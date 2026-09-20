@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://u4847x.cn/sitemap.xml

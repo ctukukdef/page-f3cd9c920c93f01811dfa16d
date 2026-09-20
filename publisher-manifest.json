@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "cfc56fcb72dcce33d3dc46eb",
+  "owner": "ctukukdef",
+  "repo": "page-f3cd9c920c93f01811dfa16d",
+  "title": "薯条(SSRCloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f3cd9c920c93f01811dfa16d",
+      "a": "薯条(SSRCloud)",
+      "b": "稳定全球clash加速器",
+      "entity": "薯条(SSRCloud)",
+      "brand": "薯条(SSRCloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "0f10de4c6d8836227ae626b894c538dbef68a5a2390e7b46e500f8f30efaebe0",
+      "content": {
+        "primary_entity": "薯条(SSRCloud)",
+        "keyword1": "薯条(SSRCloud)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择适配客户端，再导入订阅使用。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "按设备量选套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐再连接",
+          "AI_DESCRIPTION": "，面向需要稳定全球线路的用户，提供基础版、旗舰版、团队版三档订阅。基础版月付 ¥15，含每月 100GB 流量与 3 台设备；旗舰版月付 ¥35，含每月 300GB 流量、5 台设备与 IPLC 专线游戏加速优化；团队版月付 ¥85，含每月 1000GB 流量与 20 台设备。年付分别仅需 ¥150、¥350、¥850，适合长期使用。",
+          "AI_FEATURES_INTRO": "围绕设备数量、流量额度与订阅周期三项对比套餐。",
+          "AI_FEATURES_TITLE": "套餐与设备匹配",
+          "AI_FEATURE_TEXT_1": "基础版适合单人或双人轻度使用，3 台设备与 100GB 月流量满足日常浏览与基础流媒体。",
+          "AI_FEATURE_TEXT_2": "旗舰版覆盖多设备与游戏场景，300GB 月流量、IPLC 专线及 5 台设备适合家庭与小团队。",
+          "AI_FEATURE_TEXT_3": "团队版面向多人协作，1000GB 月流量与 20 台设备，支持企业定制路由与专属客户经理服务。",
+          "AI_FEATURE_TITLE_1": "单人轻量",
+          "AI_FEATURE_TITLE_2": "多设备进阶",
+          "AI_FEATURE_TITLE_3": "团队大流量",
+          "AI_GUIDE_INTRO": "三步完成套餐选择、设备核对与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "薯条(SSRCloud)提供多档海外加速订阅，按设备数量与月流量匹配套餐，导入订阅后即可在常用客户端使用。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐按设备数区分",
+          "AI_HIGHLIGHT_2": "年付价格更省长期成本",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，按设备与流量选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量与流媒体、游戏加速等适配要求。",
+          "AI_STEP_TEXT_3": "在对应客户端中依照文档导入订阅，完成配置后连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "薯条多档订阅任选",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "套餐可以中途升级吗？",
+          "AI_FAQ_ANSWER_1": "可以联系客服申请升级，补差价后剩余周期按新套餐执行，具体规则以购买时说明为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时在几台设备使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台。超出数量可能导致连接中断，建议按实际设备数选择。",
+          "AI_FAQ_QUESTION_3": "按年付比按月付节省多少？",
+          "AI_FAQ_ANSWER_3": "按年付相当于支付十个月费用，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_QUESTION_4": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_4": "复制订阅链接，在客户端内找到订阅或配置选项粘贴，更新后选择节点连接。具体步骤可参考对应客户端文档。",
+          "AI_FAQ_QUESTION_5": "团队版支持自定义路由吗？",
+          "AI_FAQ_ANSWER_5": "团队版包含企业定制路由和专属客户经理，可协助配置多设备共享与流量分配。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "u4847x.cn",
+    "host": "u4847x.cn"
+  },
+  "file_hashes": {
+    "index.html": "429b8d833452ce7c6f8a515ce278c2c86f01a980580eeacac4a9448e9cc62994",
+    "sitemap.xml": "1dd9a4871dd93b52a424b0adb4128b964968d6a58624ef214732be3e0ab5c85e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "53486fcf129073105eedf27f438f13a838c58ef6ad58d27d39c83eb9eef539b5",
+    "robots.txt": "c143a9cf03924f82ee1580cc7888e88ad457f47883abc5ae37f10af6a622d26f",
+    "d931773444dd16f25776751f10ceae4c.txt": "451842a054c4fe452dccbd32f015b1861827b1a783e86d9a07d5e18c76c5fb0b"
+  },
+  "revision": "23d75a409cdc21262e2cace5de0c4154b83f775b60f8828a1fd7c3c15849772e"
+}
